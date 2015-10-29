@@ -6,10 +6,10 @@ First, define a ContextLoaderListener in your web.xml which boots up your Spring
              xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
              version="3.0">
         <listener>
-            <listener-class>org.springframework.web.context.**ContextLoaderListener**</listener-class>
+            <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
         </listener>
         <listener>
-            <listener-class>org.scalatra.servlet.**ScalatraListener**</listener-class>
+            <listener-class>org.scalatra.servlet.ScalatraListener</listener-class>
         </listener>
     </web-app>
 
